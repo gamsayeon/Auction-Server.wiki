@@ -27,7 +27,7 @@ https://gamsayeon.tistory.com/category/Toy%20Project/Auction-Server
 
 ***
 1. K&R 스타일로 중괄호 선언한다. 줄 마지막에 '{'를 사용하고 블럭을 종료할 때는 새줄을 삽입하고 '}'를 사용하여 종료한다.
-
+단, 중괄호가 문장을 종료하거나 메소드, 생성자 또는 명명된 클래스의 본문을 종료할 때만 닫는 중괄호 뒤에 줄 바꿈합니다.( if-else 문, switch 문 여러개의 case문 )
 ex)
 ``` java
 if (resultProduct.getProductStatus() != ProductStatus.PRODUCT_REGISTRATION) {
